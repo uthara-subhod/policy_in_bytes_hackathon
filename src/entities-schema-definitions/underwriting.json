@@ -1,0 +1,9 @@
+{
+    "_DM_lvxspsjjh": {
+        "id": "_DM_lvxspsjjh",
+        "name": "underwriting",
+        "dbType": "dbModel",
+        "dbConfigId": "sd_A5cGFEHBQssb2IEs",
+        "dbName": "postgres"
+    }
+}
